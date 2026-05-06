@@ -98,7 +98,7 @@ The canonical surface I use is Cursor + a Databricks MCP that drives sampling an
 > The demo runs against a public customer-support intent dataset, classified with a small local model, persisted to a SQLite file. No accounts, no API keys, no warehouse required. ~5 minutes.
 
 ```bash
-git clone https://github.com/<your-username>/eval-loop.git
+git clone https://github.com/erinozolins/eval-loop.git
 cd eval-loop
 make demo            # bootstraps SQLite, classifies a sample, opens the review UI
 ```
@@ -236,4 +236,4 @@ MIT. See [LICENSE](LICENSE).
 
 I built the production version of this workflow at [Zapier](https://zapier.com) for a Claude-based DSAT root-cause classifier. The internal version stays internal; this repo is the design and the runbook, made portable. Notes, corrections, and PRs welcome.
 
-— [Erin Ozolins](https://github.com/<your-username>)
+— [Erin Ozolins](https://github.com/erinozolins)
